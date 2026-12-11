@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>[Your Name]</title>
-  <meta name="description" content="[One sentence about you and your work.]">
+  <title>Brady O'Shea</title>
+  <meta name="description" content="Statistics student at Cal Poly SLO with a minor in data science.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -20,14 +20,14 @@
   <header class="site-header">
     <div class="container">
       <nav aria-label="Main">
-        <a class="site-title" href="#top">[Your Name]</a>
+        <a class="site-title" href="#top">Brady O'Shea</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#courses">Courses</a>
-        <a href="insert.link">GitHub</a>
-        <a href="insert.link">LinkedIn</a>
-        <a href="insert.link">Resume</a>
+        <a href="https://github.com/Brady-Oshea">GitHub</a>
+        <a href="https://www.linkedin.com/in/brady-o-shea-682266336/">LinkedIn</a>
+        <a href="assets/resume.pdf">Resume</a>
       </nav>
     </div>
   </header>
@@ -36,12 +36,12 @@
 
     <section class="intro" aria-label="About">
       <div>
-        <p class="subtitle">[Major], [School]</p>
-        <h1>[Your Name]</h1>
-        <p class="lead">[One or two sentences about you.]</p>
-        <p>Email: <a href="mailto:you@example.edu">[you@example.edu]</a></p>
+        <p class="subtitle">Statistics and Data Science minor, Cal Poly San Luis Obispo</p>
+        <h1>Brady O'Shea</h1>
+        <p class="lead">I'm a third-year statistics student who currently works for the Cal Poly Football Team as a Recruiting Data Analyst Intern. I build web scrapers, dashboards, and reports that coaches and staff use to make recruiting decisions. I'm looking for a summer 2027 internship in statistics, data science, or sports analytics.</p>
+        <p>Email: <a href="mailto:bjoshea@calpoly.edu">bjoshea@calpoly.edu</a></p>
       </div>
-      <img src="assets/placeholder-photo.svg" alt="[Your Name]" width="180" height="180">
+      <img src="assets/headshot.jpg" alt="Brady O'Shea" width="180" height="180">
     </section>
 
     <!-- ================================ PROJECTS ================================ -->
@@ -50,16 +50,15 @@
 
       <!-- Highlight project: your final project goes here. -->
       <article class="highlight">
-        <img src="assets/placeholder-screenshot.svg" alt="[Describe your screenshot]">
+        <img src="assets/final-project.png" alt="Chart comparing NFL draft picks' actual value to the value expected from their draft slot">
         <div>
           <span class="label">Highlight</span>
-          <h3>[Project title]</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>[tool]</li><li>[tool]</li><li>[method]</li></ul>
+          <h3>Predicting NFL draft value</h3>
+          <p>With teammates Drew Collopy and Tyler Kinney, I asked whether we can predict which NFL draft picks outperform or underperform the value expected from their draft slot. I led the model evaluation and built a model to flag likely busts among first and second round picks.</p>
+          <ul class="tags"><li>pandas</li><li>scikit-learn</li><li>model evaluation</li></ul>
           <div class="links">
-            <a href="insert.link">Demo</a>
-            <a href="insert.link">Report</a>
-            <a href="insert.link">Code</a>
+            <a href="notebooks/nfl-draft-value.html">Report</a>
+            <a href="https://github.com/Brady-Oshea/YOUR-PROJECT-REPO">Code</a>
           </div>
         </div>
       </article>
@@ -67,147 +66,158 @@
       <h3>Other projects</h3>
       <div class="grid">
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/wrangling.png" alt="Table built by joining and summarizing datasets">
           <h3>Wrangling real-world tables</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Cleaned and reshaped messy real-world tables in pandas, then combined them with joins and group-by summaries to answer questions no single table could answer alone.</p>
           <ul class="tags"><li>pandas</li><li>joins</li><li>group by</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS02 to DS04 notebook (HTML). Full analysis: your Lab 1 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="notebooks/data-wrangling.html">Notebook</a>
+            <a href="labs/lab1.pdf">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/visualizing.png" alt="Altair chart from the data visualization lab">
           <h3>Visualizing data</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Built charts in Altair and refined the encodings, color, and layout so each figure makes one point clearly to someone seeing the data for the first time.</p>
           <ul class="tags"><li>Altair</li><li>visual design</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS06 notebook (HTML). Full analysis: your Lab 2 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="notebooks/visualizing-data.html">Notebook</a>
+            <a href="labs/lab2.pdf">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/distance.png" alt="Plot comparing distances between observations">
           <h3>Distance and similarity</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Measured how similar observations are with different distance metrics, and showed how feature scaling changes which points end up looking like neighbors.</p>
           <ul class="tags"><li>distance metrics</li><li>scaling</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS07 and DS08 notebook (HTML). Full analysis: your Lab 3 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="notebooks/distance-similarity.html">Notebook</a>
+            <a href="labs/lab3.pdf">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/text.png" alt="Top TF-IDF terms from a set of documents">
           <h3>Text as data</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Turned raw text into numbers with bag of words and TF-IDF, then used those vectors to find the words and documents that stand out from the rest.</p>
           <ul class="tags"><li>bag of words</li><li>TF-IDF</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS09 notebook (HTML). Full analysis: your Lab 3 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="notebooks/text-as-data.html">Notebook</a>
+            <a href="labs/lab3.pdf">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/regression.png" alt="Predicted versus actual values from a linear regression">
           <h3>Exploring linear regressions</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Fit linear regression models in scikit-learn, using one-hot encoding to bring categorical variables into the model and interpreting what each coefficient says about the outcome.</p>
           <ul class="tags"><li>regression</li><li>one-hot encoding</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS11 and DS12 notebook (HTML). Full analysis: your Lab 4 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="notebooks/linear-regression.html">Notebook</a>
+            <a href="labs/lab4.pdf">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/nba-betting.png" alt="Chart of NBA betting line movement compared to game results">
+          <h3>Do sportsbooks shade NBA lines?</h3>
+          <p>Tested whether public bettors favor home teams and favorites, and whether sportsbooks shade their lines in response. Built a data pipeline from Action Network, hoopR, and Basketball Reference, engineered line-movement variables, and fit three regression models.</p>
+          <ul class="tags"><li>R</li><li>regression</li><li>data pipelines</li></ul>
+          <div class="spacer"></div>
+          <div class="links">
+            <a href="labs/nba-betting-report.pdf">Report</a>
+            <a href="labs/nba-betting-slides.pdf">Slides</a>
+          </div>
+        </article>
+        <article class="project">
+          <img src="assets/thumbs/evaluating.png" alt="Cross-validation scores across candidate models">
           <h3>Evaluating models</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Compared models fairly with train/test splits and cross-validation to estimate how each one would perform on data it has never seen.</p>
           <ul class="tags"><li>train/test split</li><li>cross-validation</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS13 notebook (HTML). Full analysis: your Lab 5 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="notebooks/evaluating-models.html">Notebook</a>
+            <a href="labs/lab5.pdf">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/grid-search.png" alt="Grid search results across hyperparameter values">
           <h3>Tuning models with grid search</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Combined preprocessing and modeling into scikit-learn pipelines and used grid search with cross-validation to pick hyperparameters without leaking test data.</p>
           <ul class="tags"><li>pipelines</li><li>grid search</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS14 and DS15 notebook (HTML). Full analysis: your Lab 5 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="notebooks/grid-search.html">Notebook</a>
+            <a href="labs/lab5.pdf">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/knn.png" alt="Confusion matrix for a k-nearest neighbors classifier">
           <h3>Classifying with nearest neighbors</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Built k-nearest neighbors classifiers and judged them with precision and recall, focusing on which kinds of mistakes matter most rather than accuracy alone.</p>
           <ul class="tags"><li>KNN</li><li>precision and recall</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS16 notebook (HTML). Full analysis: your Lab 6 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="notebooks/knn.html">Notebook</a>
+            <a href="labs/lab6.pdf">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/logistic-svm.png" alt="Decision boundaries from logistic regression and an SVM">
           <h3>Logistic regression and SVMs</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Trained logistic regression and support vector machine classifiers on the same problem and compared their decision boundaries, accuracy, and trade-offs.</p>
           <ul class="tags"><li>logistic regression</li><li>SVM</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS17 notebook (HTML). Full analysis: your Lab 6 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="notebooks/logistic-svm.html">Notebook</a>
+            <a href="labs/lab6.pdf">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/trees.png" alt="Feature importances from a random forest">
           <h3>Decision trees and random forests</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Grew decision trees, then combined many of them into random forests to reduce overfitting, and used feature importances to see which variables drive the predictions.</p>
           <ul class="tags"><li>decision trees</li><li>random forests</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS18 and the ensembles notebook notebook (HTML). Full analysis: your Lab 7 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="notebooks/trees-forests.html">Notebook</a>
+            <a href="labs/lab7.pdf">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/kmeans.png" alt="Scatter plot of k-means clusters">
           <h3>Clustering with k-means</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Grouped unlabeled data with k-means and used silhouette scores to choose a sensible number of clusters, then described what each cluster represents.</p>
           <ul class="tags"><li>k-means</li><li>silhouette</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS19 and DS20 notebook (HTML). Full analysis: your Lab 8 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="notebooks/kmeans.html">Notebook</a>
+            <a href="labs/lab8.pdf">Full analysis</a>
           </div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
+          <img src="assets/thumbs/hierarchical-dbscan.png" alt="Dendrogram from hierarchical clustering">
           <h3>Hierarchical clustering and DBSCAN</h3>
-          <p>[2 to 3 sentences about this project.]</p>
+          <p>Compared hierarchical clustering and DBSCAN with k-means, showing when density-based methods find odd-shaped clusters and outliers that k-means misses.</p>
           <ul class="tags"><li>hierarchical</li><li>DBSCAN</li></ul>
           <div class="spacer"></div>
           <div class="links">
             <!-- Notebook: your exported DS21 and DS22 notebook (HTML). Full analysis: your Lab 8 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
+            <a href="notebooks/hierarchical-dbscan.html">Notebook</a>
+            <a href="labs/lab8.pdf">Full analysis</a>
           </div>
         </article>
       </div>
@@ -218,25 +228,13 @@
       <h2 id="experience-heading">Work experience</h2>
 
       <div class="entry">
-        <div class="when">[Start] to [End]</div>
+        <div class="when">Fall 2026 to Present</div>
         <div>
-          <h3>[Role]</h3>
-          <div class="where">[Organization], [City]</div>
+          <h3>Recruiting Data Analyst Intern</h3>
+          <div class="where">Cal Poly Football, San Luis Obispo</div>
           <ul>
-            <li>[Responsibility or accomplishment]</li>
-            <li>[Responsibility or accomplishment]</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="when">[Start] to [End]</div>
-        <div>
-          <h3>[Role]</h3>
-          <div class="where">[Organization], [City]</div>
-          <ul>
-            <li>[Responsibility or accomplishment]</li>
-            <li>[Responsibility or accomplishment]</li>
+            <li>Built web scrapers in R that pull stats and measurements for JUCO, Division II, and Cal Poly players so the staff can update recruiting data every week</li>
+            <li>Track player progressions by position during the season and turn game data into visualizations, summary reports, and a Power BI dashboard for coaches</li>
           </ul>
         </div>
       </div>
@@ -268,7 +266,7 @@
         </div>
         <div>
           <h3>Other</h3>
-          <ul class="tags"><li>[skill]</li><li>[skill]</li></ul>
+          <ul class="tags"><li>R</li><li>Tableau</li><li>Power BI</li><li>SQL</li><li>Shiny</li><li>web scraping</li></ul>
         </div>
       </div>
     </section>
@@ -279,10 +277,10 @@
       <ul class="courses">
         <li><span class="code">DATA 3301</span> Introduction to Data Science (Fall 2026)
           <span class="what">Data wrangling, visualization, distance and text, regression, classification, model evaluation, clustering</span></li>
-        <li><span class="code">[Course code]</span> [Course title] ([Term])
-          <span class="what">[Topics]</span></li>
-        <li><span class="code">[Course code]</span> [Course title] ([Term])
-          <span class="what">[Topics]</span></li>
+        <li><span class="code">STAT 470</span> Sports Analytics (Spring 2026)
+          <span class="what">Bayesian inference, Bradley-Terry models, mixed-effects models, Markov chains, clustering, Shiny and Tableau dashboards</span></li>
+        <li><span class="code">STAT 431</span> Advanced Statistical Computing with R (Winter 2026)
+          <span class="what">R package development, testing, code optimization, Quarto and Shiny dashboards</span></li>
       </ul>
     </section>
 
@@ -290,7 +288,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>[Your Name], [Year]</p>
+      <p>Brady O'Shea, 2026</p>
     </div>
   </footer>
 
